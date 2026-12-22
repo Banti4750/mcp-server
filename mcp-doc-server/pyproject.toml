@@ -1,0 +1,10 @@
+[project]
+name = "mcp-doc-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=4.2.10",
+    "httpx>=0.29.0",
+]

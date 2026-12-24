@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "rag-doc-mcp": {
+      "command": "C:\\Users\\banti\\.local\\bin\\uv.exe",
+      "args": [
+        "--directory",
+        "X:\\mcp-server\\rag-doc-mcp-server",
+        "run",
+        "main.py"
+      ]
+    }
+  }
+}

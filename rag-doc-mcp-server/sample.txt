@@ -1,0 +1,9 @@
+Zephyr X200 Router - User Guide
+
+Factory reset: Hold the small recessed RESET button on the back panel for 10 seconds until the power light blinks amber. All settings return to defaults.
+
+Default login: Open http://192.168.50.1 in a browser. The default username is admin and the default password is printed on the sticker under the router.
+
+Warranty: The Zephyr X200 comes with a 3-year limited warranty. Water damage is not covered.
+
+Wi-Fi: The router supports Wi-Fi 6 on both the 2.4 GHz and 5 GHz bands. For best speed, connect gaming devices to the 5 GHz band.
